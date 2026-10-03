@@ -3,7 +3,6 @@ layout: post
 title: "How to Host “Rulette”"
 date: 2026-10-03
 description: "Sometimes, making a board game fun is all in the presentation."
-published: true
 tags:
   - game
 ---
