@@ -12,11 +12,11 @@ tags:
 This article includes spoilers for “Rulette”, an episode from Season 7 of <i>Game Changer</i>.
 </div>
 
-For [last week's post]({{'/Rulette-but-its-Google-Slides/' | relative_url }}), I created a Google Slides board game
+For [last month's post]({{'/Rulette-but-its-Google-Slides/' | relative_url }}), I created a Google Slides board game
 adaptation for the _Game Changer_ episode [“Rulette”](https://www.youtube.com/watch?v=97sV8JN5NWs). While the article
 was free of spoilers, that came at the expense of not being able to explain the game design comprehensively. To right
-this wrong, this week's post will look at how you can set up and host your own game of Rulette for your friends, should
-you fancy a night of merriment and chaos.
+this wrong, this post will look at how you can set up and host your own game of Rulette for your friends, should you
+fancy a night of merriment and chaos.
 
 
 ### Finding your players and preparing the game
