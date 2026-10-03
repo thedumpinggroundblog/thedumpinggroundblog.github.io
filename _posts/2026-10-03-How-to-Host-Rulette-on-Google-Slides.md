@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "How to Host “Rulette”"
-date: 2026-09-13
+date: 2026-10-03
 description: "Sometimes, making a board game fun is all in the presentation."
 published: true
 tags:
@@ -244,4 +244,4 @@ You can find the Google Slides template presentation
 Its Apps Script source code is available on <a href="https://github.com/raphaellith/Rulette">GitHub</a>.
 </div>
 
-<link rel="stylesheet" href="{{ '/assets/2026-09-20/style.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/2026-10-03/style.css' | relative_url }}">
