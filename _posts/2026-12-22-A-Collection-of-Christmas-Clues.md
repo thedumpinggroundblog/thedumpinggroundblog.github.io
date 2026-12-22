@@ -64,5 +64,4 @@ Two clues have identical answers. Which is the odd one out?
 </div>
 
 
-
 <link rel="stylesheet" href="{{ '/assets/2026-12-22/style.css' | relative_url }}">
