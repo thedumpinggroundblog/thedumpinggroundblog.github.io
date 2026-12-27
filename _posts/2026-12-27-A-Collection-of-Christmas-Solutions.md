@@ -2,7 +2,7 @@
 layout: post
 title: "A Collection of Christmas Solutions"
 date: 2026-12-27
-description: "Three anagrams, two silent nights and a partridge in a pear tree."
+description: "Presents, fir cones and a barrel of carols."
 tags:
   - puzzle
   - wordplay
